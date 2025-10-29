@@ -1,0 +1,143 @@
+{
+  "basic_info": {
+    "name": "Café Sammeltasse",
+    "full_name": "Begegnungscafé Sammeltasse",
+    "tagline": "Ein Ort der Begegnung seit 1985",
+    "tagline_en": "A Place of Encounter Since 1985",
+    "established": "1985",
+    "type": "Community Meeting Café",
+    "operator": "Diakonieverein Lankwitz e.V."
+  },
+
+  "contact": {
+    "phone": "+49 30 7742029",
+    "phone_display": "+49 30 7742029",
+    "email": "cafesammeltasse@web.de",
+    "address": {
+      "street": "Kaiser-Wilhelm-Straße 75-79",
+      "city": "Berlin",
+      "district": "Lankwitz",
+      "postal_code": "12247",
+      "country": "Deutschland"
+    },
+    "website": "https://www.lankwitzer-kirchengemeinden.de/angebote/cafe-sammeltasse"
+  },
+
+  "hours": {
+    "weekday_morning": {
+      "days": "Montag - Freitag",
+      "time": "09:00 - 13:00",
+      "note": "Frühstückscafé"
+    },
+    "weekday_afternoon": {
+      "days": "Montag - Freitag",
+      "time": "15:00 - 18:00"
+    },
+    "weekend": {
+      "days": "Sonntags & Feiertage",
+      "time": "15:00 - 18:00"
+    }
+  },
+
+  "offerings": {
+    "breakfast": [
+      "Frische Brötchen",
+      "Lachsbrötchen",
+      "Mettbrötchen",
+      "Verschiedene Aufschnitte"
+    ],
+    "beverages": {
+      "hot": ["Kaffee", "Tee-Auswahl", "Heiße Schokolade"],
+      "cold": ["Rhabarber-Schorle", "Alkoholfreie Getränke"]
+    },
+    "cakes": [
+      "Zitronenkuchen (hausgemacht)",
+      "Eierkuchen (hausgemacht)",
+      "Wechselnde Kuchenangebote",
+      "Erdbeereis (hausgemacht)"
+    ],
+    "special": [
+      "Waffel-Nachmittage (zweiwöchentlich)",
+      "Würstchen an Themen-Nachmittagen"
+    ]
+  },
+
+  "features": [
+    {
+      "icon": "wheelchair",
+      "title": "Barrierefrei",
+      "description": "Rollstuhlgerechter Zugang"
+    },
+    {
+      "icon": "users",
+      "title": "Gemeinschaftsraum",
+      "description": "Treffpunkt für alle Generationen"
+    },
+    {
+      "icon": "music",
+      "title": "Live Musik",
+      "description": "Freitags Klavier oder Akkordeon"
+    },
+    {
+      "icon": "palette",
+      "title": "Kunst-Ausstellungen",
+      "description": "Wechselnde Künstler an den Wänden"
+    },
+    {
+      "icon": "book",
+      "title": "Geschichten-Erzählung",
+      "description": "Täglich um 14:00 Uhr"
+    },
+    {
+      "icon": "gamepad",
+      "title": "Brettspiele",
+      "description": "Gemütliches Spielen möglich"
+    },
+    {
+      "icon": "laptop",
+      "title": "Laptop-freundlich",
+      "description": "Arbeiten willkommen"
+    },
+    {
+      "icon": "heart",
+      "title": "Ehrenamtlich geführt",
+      "description": "Mit Liebe von 35-40 Freiwilligen"
+    }
+  ],
+
+  "atmosphere": {
+    "description_de": "Warmer, einladender Gemeinschaftsraum mit angenehmer Atmosphäre. Bestickte Tischdecken mit Blumenmotiven, kleine Vasen mit Ranunkeln und eine Atmosphäre, in der sich Besucher schnell willkommen fühlen.",
+    "description_en": "Warm, welcoming community space with a notably pleasant atmosphere. Embroidered tablecloths with flower motifs, small vases with ranunculus blooms, and an atmosphere where visitors quickly feel welcome.",
+    "highlights": [
+      "Hell und luftig eingerichtet",
+      "Gemütliches Ambiente",
+      "Liebevolle Details",
+      "Perfekt für Gespräche oder ruhige Momente"
+    ]
+  },
+
+  "unique_selling_points": [
+    "Seit 40 Jahren in Betrieb",
+    "Von Freiwilligen mit Herz geführt",
+    "Faire, erschwingliche Preise",
+    "Hausgemachte Kuchen und Speisen",
+    "Intergenerationeller Treffpunkt",
+    "Kulturelle Veranstaltungen",
+    "Soziale Beratungsangebote"
+  ],
+
+  "transportation": {
+    "nearest_stop": "Lankwitz Kirche (1 Min. zu Fuß)",
+    "bus_lines": ["181", "184", "187", "X83"],
+    "subway": ["U6", "U9"],
+    "s_bahn": "S Südende (21 Min. zu Fuß)"
+  },
+
+  "special_events": [
+    "Live-Musik freitags",
+    "Waffel-Nachmittage",
+    "Literarische Lesungen",
+    "Kunst-Ausstellungen",
+    "Bildungsabende zu Pflege und Demenz"
+  ]
+}

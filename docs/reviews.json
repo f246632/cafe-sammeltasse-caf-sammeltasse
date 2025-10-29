@@ -1,0 +1,55 @@
+{
+  "overall_rating": "5.0",
+  "total_reviews": 13,
+  "source": "Google Maps via foodpearl.com",
+  "reviews": [
+    {
+      "author": "Tom Geisser",
+      "rating": 4,
+      "text": "Vom sehr guten Frühstück bis zu den selbstgemachten exzellenten Kuchen. Hell und luftig eingerichtet.",
+      "text_en": "From very good breakfast to excellent homemade cakes. Bright and airy furnished.",
+      "date": "Recent",
+      "highlights": ["breakfast", "homemade cakes", "atmosphere"]
+    },
+    {
+      "author": "Daniela Wittmann",
+      "rating": 4,
+      "text": "Sehr leckeres Frühstücksbuffet, liebevolle Bedienung.",
+      "text_en": "Very tasty breakfast buffet, loving service.",
+      "date": "Recent",
+      "highlights": ["breakfast", "service"]
+    },
+    {
+      "author": "Lucie Neduchal",
+      "rating": 5,
+      "text": "Reichhaltiges, leckeres Frühstück.",
+      "text_en": "Rich, delicious breakfast.",
+      "date": "Recent",
+      "highlights": ["breakfast", "food quality"]
+    },
+    {
+      "author": "Gregorius Goldstein",
+      "rating": 5,
+      "text": "Leckeres hausgemachtes Erdbeereis.",
+      "text_en": "Delicious homemade strawberry ice cream.",
+      "date": "Recent",
+      "highlights": ["homemade", "desserts"]
+    },
+    {
+      "author": "LA MiKe",
+      "rating": 4,
+      "text": "Gemütliches Ambiente in einer Pflegeeinrichtung. Kuchen und Torten sehr zu empfehlen, faire Preise.",
+      "text_en": "Cozy ambiance in a care facility. Cakes and pastries highly recommended, fair prices.",
+      "date": "Recent",
+      "highlights": ["atmosphere", "cakes", "value"]
+    },
+    {
+      "author": "Johannes Olschina",
+      "rating": 5,
+      "text": "Neuartiges Café mit Frühstück, Snacks und Waffeln.",
+      "text_en": "Novel café with breakfast, snacks and waffles.",
+      "date": "Recent",
+      "highlights": ["breakfast", "waffles", "variety"]
+    }
+  ]
+}
